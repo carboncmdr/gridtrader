@@ -1,6 +1,6 @@
 # gridtrader（网格交易策略工具集）
 
-**gridtrader** 是量化策略 agent **Mark**（[quant-agent](https://github.com/xhqing/quant-agent)）名下的子项目。2026-11-08 曾并入 quant-agent 成为目录，2026-11-23 抽回为独立仓库——两段历史都在本仓库提交记录里。默认分支为 **`main`**（2026-11-23 由 `master` 改名）。
+**gridtrader** 是量化策略 agent **Mark**（[quant-agent](https://github.com/carboncmdr/quant-agent)）名下的子项目。2026-11-08 曾并入 quant-agent 成为目录，2026-11-23 抽回为独立仓库——两段历史都在本仓库提交记录里。默认分支为 **`main`**（2026-11-23 由 `master` 改名）。
 
 网格交易策略开发及回测工具（Python / backtrader，Pipenv 管理依赖）。工具只做回测，**不下单、不接实盘**。
 
