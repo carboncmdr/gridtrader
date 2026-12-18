@@ -7,7 +7,7 @@
 ## 定位与边界
 
 - 版本号与改动记录以本仓库根 `VERSION` / `CHANGELOG.md` 为准。
-- 角色：**本项目主工作区（main 分支）= subLeader**——ff 同步 local main、从自身 main 建删任务 worktree、派 Worker、合并自身 PR、发自身版本、回收 Worker；**本项目 worktree = Worker**——只干当前 worktree 的这一件事，干完向派它的 Leader 汇报（改了什么 / 验证结果 / PR 号 / 遗留问题），不碰 local main、不建删 worktree、不合并、不发版。
+- 角色：**本项目主工作区（main 分支）= projLeader**（旧称 subLeader）——ff 同步 local main、从自身 main 建删任务 worktree、派 projWorker、合并自身 PR、发自身版本、回收 projWorker；**本项目 worktree = projWorker**（旧称 Worker）——只干当前 worktree 的这一件事，干完向派它的 Leader 汇报（改了什么 / 验证结果 / PR 号 / 遗留问题），不碰 local main、不建删 worktree、不合并、不发版。会话名按 `<项目名>-projLeader` / `<项目名>-projWorker`（不用负责人名字）。
 
 ## 数据契约（本目录最容易被搞坏的地方）
 

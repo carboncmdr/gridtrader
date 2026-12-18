@@ -4,7 +4,7 @@
 
 ## 你的角色
 
-角色只看两件事：cwd 所在项目 + 当前是否停在 `main`。**本项目主工作区（main 分支）= subLeader**——ff 同步 local main、从自身 main 建删任务 worktree、派 Worker、合并自身 PR、发自身版本、回收 Worker，对上级与 sibling 子项目只读；**本项目 worktree = Worker**：只做当前 worktree 里这一件事，干完汇报（改了什么 / 验证结果 / PR 号 / 遗留问题），不碰 local main、不建删 worktree、不合并、不发版。工具只做回测，**不下单、不接实盘**。
+角色只看两件事：cwd 所在项目 + 当前是否停在 `main`。**本项目主工作区（main 分支）= projLeader**（旧称 subLeader）——ff 同步 local main、从自身 main 建删任务 worktree、派 projWorker、合并自身 PR、发自身版本、回收 projWorker，对上级与 sibling 子项目只读；**本项目 worktree = projWorker**（旧称 Worker）：只做当前 worktree 里这一件事，干完汇报（改了什么 / 验证结果 / PR 号 / 遗留问题），不碰 local main、不建删 worktree、不合并、不发版。会话名按 `<项目名>-projLeader` / `<项目名>-projWorker`（不用负责人名字）；别人的项目要变就 call 它的负责人，不得直接修改。工具只做回测，**不下单、不接实盘**。
 
 ## 分支
 
